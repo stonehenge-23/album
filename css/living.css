@@ -1,0 +1,102 @@
+/* The living map. Everything here is scoped under .lm (the family map) and .lm-way (the wagon trip).
+   Made for a screen held sideways and for eyes that like large type: nothing on it is under 19px. */
+@font-face{font-family:"LM Archivo";src:url(../fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"LM League";src:url(../fonts/leaguegothic.woff2) format("woff2");font-weight:400;font-stretch:75% 100%;font-display:swap}
+/* the map fills the screen, under the bar at the top; the wagon trip takes the size of its own box */
+section.lm:not(.lm-way){height:100vh;height:100dvh}
+.lm{position:relative;overflow:hidden;background:#0A0B0D;color:#F4F1EA;font-family:"LM Archivo",Archivo,system-ui,sans-serif;--lt:calc(var(--top,64px) + 16px);--lp:rgba(10,12,15,.86);-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-text-size-adjust:100%}
+.lm *{box-sizing:border-box}
+.lm button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;-webkit-appearance:none;appearance:none}
+.lm .lm-c{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none;cursor:grab}
+.lm .lm-c:active{cursor:grabbing}
+.lm .lm-sky{position:absolute;inset:0 0 auto;height:260px;pointer-events:none;background:linear-gradient(180deg,rgba(10,11,13,.90) 0,rgba(10,11,13,.62) 32%,rgba(10,11,13,.18) 72%,rgba(10,11,13,0) 100%)}
+.lm .lm-h{position:absolute;left:max(36px,env(safe-area-inset-left));top:var(--lt);margin:0;font:400 60px/.93 "LM League",sans-serif;font-stretch:92%;letter-spacing:.002em;color:#F4F1EA;text-shadow:0 2px 20px rgba(6,10,14,.8);pointer-events:none;transition:opacity .45s;text-align:left;isolation:isolate}
+.lm .lm-h:before{content:"";position:absolute;inset:-110px -330px -210px -60px;z-index:-1;background:radial-gradient(88% 80% at 9% 18%,rgba(9,10,13,.86) 0,rgba(9,10,13,.84) 54%,rgba(9,10,13,.66) 66%,rgba(9,10,13,.34) 80%,rgba(9,10,13,.1) 92%,rgba(9,10,13,0) 100%)}
+.lm.lm-free .lm-h{opacity:0}
+/* pins: a round picture on a stem, with its name on a dark plate */
+.lm .lm-pins{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.lm .lm-pin{position:absolute;left:0;top:0;width:0;height:0;pointer-events:none;will-change:transform}
+.lm .lm-pin i{position:absolute;left:-1.5px;bottom:0;width:3px;height:80px;background:#fff;transform:scaleY(0);transform-origin:50% 100%;transition:transform .42s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 5px rgba(4,16,22,.5)}
+.lm .lm-pin i:after{content:"";position:absolute;left:-4px;bottom:-5px;width:11px;height:11px;border-radius:50%;background:#fff;box-shadow:0 1px 5px rgba(4,16,22,.6)}
+.lm .lm-pin img{position:absolute;z-index:1;left:-42px;bottom:78px;width:84px;height:84px;max-width:none;border-radius:50%;border:4px solid var(--c);background:#2a2b2e;object-fit:cover;box-shadow:0 10px 24px rgba(3,12,18,.55);transform:translateY(60px) scale(0);transition:transform .5s cubic-bezier(.2,1.25,.35,1);pointer-events:auto}
+.lm .lm-pin span{position:absolute;bottom:88px;min-height:64px;padding:6px 18px 7px 54px;display:flex;flex-direction:column;justify-content:center;white-space:nowrap;font-size:20px;line-height:1.2;font-weight:600;color:#EFEBE2;background:var(--lp);opacity:0;transition:opacity .3s}
+.lm .lm-pin span b{display:block;font-weight:720;font-size:23px;line-height:1.16;letter-spacing:-.005em;color:#fff}
+.lm .lm-pin.big i,.lm .lm-pin.mini i{transform:none}
+.lm .lm-pin.big img{transform:none}
+.lm .lm-pin.r span{left:0;border-radius:32px 14px 14px 32px;opacity:1;pointer-events:auto;text-align:left}
+.lm .lm-pin.l span{right:0;border-radius:14px 32px 32px 14px;padding:6px 54px 7px 18px;opacity:1;text-align:right;pointer-events:auto}
+.lm .lm-pin.mini i{height:20px}
+.lm .lm-pin.mini img{width:44px;height:44px;left:-22px;bottom:17px;border-width:3px;transform:none;box-shadow:0 4px 12px rgba(3,12,18,.6)}
+.lm .lm-pin.mini:before{content:"";position:absolute;left:-29px;bottom:-5px;width:58px;height:69px;pointer-events:auto}
+.lm .lm-pin:focus-visible{outline:none}.lm .lm-pin:focus-visible img{outline:4px solid #fff;outline-offset:3px}
+.lm .lm-pin[data-two] img{left:-66px}.lm .lm-pin[data-two] img.two{left:-18px;border-color:#85C9FF}.lm .lm-pin[data-two] img:not(.two){border-color:#FF7054}
+.lm .lm-pin[data-two] span{padding-left:80px}.lm .lm-pin[data-two].l span{padding-left:18px;padding-right:80px}
+.lm .lm-pin[data-two].mini img{left:-34px}.lm .lm-pin[data-two].mini img.two{left:-10px}
+/* towns */
+.lm .lm-town{position:absolute;left:0;top:0;width:0;height:0;opacity:0;transition:opacity .35s;pointer-events:none}
+.lm .lm-town.on{opacity:1}
+.lm .lm-town i{position:absolute;z-index:1;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid #0A2331;box-shadow:0 1px 6px rgba(4,16,22,.6)}
+.lm .lm-town span{position:absolute;top:-17px;padding:3px 11px 4px;border-radius:9px;background:var(--lp);white-space:nowrap;font-size:21px;line-height:27px;font-weight:680;color:#fff;opacity:0}
+.lm .lm-town.r span{left:13px;opacity:1}.lm .lm-town.l span{right:13px;opacity:1}.lm .lm-town.t span{left:0;top:-49px;transform:translateX(-50%);opacity:1}.lm .lm-town.b span{left:0;top:14px;transform:translateX(-50%);opacity:1}
+/* controls */
+.lm .lm-zoom{position:absolute;right:max(24px,env(safe-area-inset-right));top:var(--lt);display:grid;grid-auto-flow:column;gap:10px}
+.lm .lm-zoom button{width:60px;height:60px;border-radius:50%;background:var(--lp);display:grid;place-items:center;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.24)}
+.lm .lm-zoom button:active{background:rgba(60,64,70,.95)}
+.lm .lm-zoom svg{width:30px;height:30px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.lm .lm-chips{position:absolute;right:max(24px,env(safe-area-inset-right));top:calc(var(--lt) + 72px);display:flex;flex-direction:column;align-items:flex-end;gap:7px}
+.lm .lm-chips button{height:56px;padding:0 20px 0 16px;border-radius:28px;background:var(--lp);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.20);font-weight:660;font-size:21px;color:#fff;display:flex;align-items:center;gap:11px;white-space:nowrap;transition:background .2s,color .2s}
+.lm .lm-chips i{width:15px;height:15px;border-radius:50%;flex:none}
+.lm .lm-chips button[aria-pressed=true]{background:#F4F1EA;color:#0A0B0D}
+.lm .lm-chips button.lm-about{padding:0 20px}
+.lm .lm-follow{position:absolute;left:50%;top:var(--lt);transform:translateX(-50%);height:60px;padding:0 28px 0 22px;border-radius:30px;background:#fff!important;color:#0A0B0D!important;font-weight:700!important;font-size:22px!important;display:flex;align-items:center;gap:12px;white-space:nowrap;box-shadow:0 10px 30px rgba(3,12,18,.45)}
+.lm .lm-follow[hidden]{display:none}
+.lm .lm-follow svg{width:25px;height:25px;fill:none;stroke:#0A0B0D;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+/* the panel along the bottom: year, what is happening, play, and the timeline */
+.lm .lm-bar{position:absolute;left:0;right:0;bottom:0;padding:8px max(36px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(36px,env(safe-area-inset-left));background:rgba(10,11,13,.93)}
+.lm .lm-bar:before{content:"";position:absolute;left:0;right:0;bottom:100%;height:80px;pointer-events:none;background:linear-gradient(0deg,rgba(10,11,13,.93),rgba(10,11,13,.5) 38%,rgba(10,11,13,0))}
+.lm .lm-now{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;min-height:84px}
+.lm .lm-yr{font:400 100px/.8 "LM League",sans-serif;letter-spacing:-.005em;color:#F4F1EA;font-variant-numeric:tabular-nums;padding-top:.06em;min-width:1.42em}
+.lm .lm-t{margin:0;font-size:26px;line-height:1.32;font-weight:500;color:#EFEBE2;text-wrap:pretty}
+.lm .lm-t b{font-weight:740;color:#fff}
+.lm .lm-t em{font-style:normal;font-weight:740;color:#FFC93C;margin-right:.45em}.lm .lm-t em:empty{display:none}
+.lm .lm-t.lm-inn{animation:lm-in .5s both}
+@keyframes lm-in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+.lm .lm-play{width:78px;height:78px;border-radius:50%;background:#FFC93C!important;display:grid;place-items:center;flex:none}
+.lm .lm-play svg{width:40px;height:40px;fill:#0A0B0D}
+.lm .lm-play:active{background:#fff!important}
+.lm .lm-track{position:relative;height:86px;margin:0 -12px;padding:8px 12px 0;touch-action:none;cursor:pointer;outline:none}
+.lm .lm-track svg{display:block;overflow:visible}
+.lm .lm-track .b0{fill:#F4F1EA;opacity:.34}
+.lm .lm-track .tk{stroke:#F4F1EA;stroke-opacity:.6;stroke-width:2}
+.lm .lm-track .lb{fill:#EFEBE2;font:620 21px "LM Archivo",sans-serif}
+.lm .lm-track:before,.lm .lm-track:after{content:"";position:absolute;left:12px;right:12px;top:40px;height:6px;border-radius:3px;background:rgba(244,241,234,.36)}
+.lm .lm-track:after{background:#FFC93C;-webkit-clip-path:inset(0 calc(100% - var(--k,0%)) 0 0);clip-path:inset(0 calc(100% - var(--k,0%)) 0 0)}
+.lm .lm-track b{position:absolute;left:-4px;top:27px;width:32px;height:32px;border-radius:50%;background:#FFC93C;box-shadow:0 0 0 4px #0A0B0D;z-index:1}
+.lm .lm-track:focus-visible b{box-shadow:0 0 0 4px #0A0B0D,0 0 0 8px #fff}
+.lm button:focus-visible{outline:4px solid #fff;outline-offset:3px}
+.lm .lm-c:focus-visible{box-shadow:inset 0 0 0 4px rgba(255,255,255,.6)}
+/* a big iPad */
+@media (min-height:880px) and (min-width:1280px){.lm .lm-h{font-size:72px}.lm .lm-yr{font-size:116px}.lm .lm-t{font-size:29px}}
+/* a small one */
+@media (max-width:1120px){.lm .lm-bar{padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right))}.lm .lm-h{left:max(24px,env(safe-area-inset-left));font-size:54px}.lm .lm-play{width:72px;height:72px}.lm .lm-now{gap:14px;grid-template-columns:auto minmax(0,1fr) auto}.lm .lm-yr{font-size:90px;min-width:1.38em}.lm .lm-t{font-size:25px;line-height:1.3}}
+/* Safari with its bars showing */
+@media (max-height:700px){.lm .lm-h{font-size:50px}.lm .lm-now{min-height:72px}.lm .lm-yr{font-size:82px}.lm .lm-play{width:70px;height:70px}.lm .lm-chips{top:calc(var(--lt) + 66px);gap:4px}.lm .lm-zoom button{width:58px;height:58px}.lm .lm-bar{padding-top:4px;padding-bottom:calc(2px + env(safe-area-inset-bottom))}}
+/* a phone on its side: the families go along the top */
+@media (max-height:479px){
+.lm{--lt:calc(var(--top,64px) - 8px)}.lm .lm-h{display:none}.lm .lm-sky{height:130px}
+.lm .lm-zoom{gap:6px}.lm .lm-zoom button{width:46px;height:46px}.lm .lm-zoom svg{width:24px;height:24px}
+.lm .lm-chips{top:var(--lt);left:max(20px,env(safe-area-inset-left));right:auto;flex-direction:row;align-items:center;gap:5px}.lm .lm-chips button{height:46px;padding:0 12px 0 10px;font-size:19px;gap:7px}.lm .lm-chips button.lm-about{padding:0 12px}.lm .lm-chips i{width:12px;height:12px}
+.lm .lm-follow{top:calc(var(--lt) + 52px);height:48px;font-size:19px!important}
+.lm .lm-bar{padding:2px max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}.lm .lm-bar:before{height:36px}
+.lm .lm-now{min-height:52px;gap:16px}.lm .lm-yr{font-size:58px}.lm .lm-t{font-size:19px;line-height:1.28}.lm .lm-play{width:52px;height:52px}.lm .lm-play svg{width:27px;height:27px}
+.lm .lm-track{margin-top:-6px;height:82px}.lm .lm-track .lb{font-size:19px}
+.lm .lm-pin:not(.mini) img{width:60px;height:60px;left:-30px;bottom:54px;border-width:3px}.lm .lm-pin:not(.mini) i{height:56px}.lm .lm-pin span{bottom:55px;min-height:58px;padding:4px 14px 5px 40px;font-size:19px}.lm .lm-pin.l span{padding:4px 40px 5px 14px}.lm .lm-pin span b{font-size:20px}
+.lm .lm-pin[data-two]:not(.mini) img{left:-47px}.lm .lm-pin[data-two]:not(.mini) img.two{left:-13px}.lm .lm-pin[data-two] span{padding-left:58px}.lm .lm-pin[data-two].l span{padding-left:14px;padding-right:58px}
+.lm .lm-town span{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){.lm *{transition-duration:.01s!important;animation-duration:.01s!important}}
+/* the wagon trip: a picture that moves, not something to drag */
+.lm .lm-shell{position:absolute;inset:0;overflow:hidden}
+.lm .lm-2{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.lm.lm-way .lm-c{cursor:default;pointer-events:none;touch-action:auto}
+.lm.lm-way .lm-town span{font-size:22px}

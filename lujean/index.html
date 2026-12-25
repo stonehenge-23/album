@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>LuJean’s Magazine</title>
+<meta name="theme-color" content="#141110">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="LuJean">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/m-baby.webp" as="image">
+<link rel="stylesheet" href="show.css">
+</head>
+<body class="front">
+
+<section id="front" aria-label="The cover of LuJean’s magazine">
+  <img class="still" src="img/m-baby.webp" alt="LuJean as a baby, sitting on a sofa" draggable="false">
+  <div class="dark"></div>
+  <h1>LuJean</h1>
+  <p class="says">You don’t look too sure about the photographer.</p>
+  <div class="starts">
+    <button id="start"><i><svg viewBox="0 0 24 26" aria-hidden="true"><path d="M3 1L24 13L3 25Z"/></svg></i><span id="startT">Touch anywhere to start</span></button>
+    <button id="again" hidden>Start from the beginning</button>
+  </div>
+</section>
+
+<main id="stage" hidden>
+  <div id="book" aria-live="polite"></div>
+  <div class="credits" id="credits" hidden><div class="roll"></div></div>
+  <nav class="bar" aria-label="Magazine controls">
+    <button id="ready">I’m ready to go on</button>
+    <button id="pause">Stop here a while</button>
+    <button id="back">Go back</button>
+    <button id="next">Next</button>
+    <p id="folio" aria-hidden="true"></p>
+    <p id="paused">Touch anywhere to keep going.</p>
+    <div id="along" aria-hidden="true"><i></i></div>
+  </nav>
+</main>
+
+<section id="turn" aria-label="Please turn your iPad sideways">
+  <b>LuJean</b>
+  <h2>Please turn your iPad sideways.</h2>
+  <div class="way"><svg viewBox="0 0 440 440" aria-hidden="true">
+    <image href="img/d-suny.webp" x="-22" y="-22" width="484" height="484"/>
+    <rect x="78" y="22" width="284" height="396" rx="24" fill="none" stroke="#141110" stroke-width="5" stroke-dasharray="3 14" stroke-linecap="round"/>
+    <g fill="none" stroke="#141110" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M60 26Q24 44 17 96M2 78L17 98L35 82"/><path d="M380 414Q416 396 423 344M438 362L423 342L405 358"/></g>
+    <g class="pad"><rect x="78" y="22" width="284" height="396" rx="24" fill="#141110" stroke="#141110" stroke-width="9"/><g transform="rotate(90 220 220)"><image href="img/d-cover.webp" x="40" y="95" width="360" height="250" preserveAspectRatio="xMidYMid slice"/></g><circle cx="220" cy="31" r="3.4" fill="#5a5552"/></g>
+  </svg></div>
+  <p>If the picture doesn’t turn with it: slide down from the top right corner of the screen, tap the round button with a lock and an arrow, then turn the iPad again.</p>
+</section>
+
+<noscript>This magazine needs JavaScript turned on in Settings.</noscript>
+<script src="dims.js"></script>
+<script src="world.js"></script>
+<script src="../data/land.js"></script>
+<script src="map.js"></script>
+<script src="reels.js"></script>
+<script>window.SNDKEY="lujean.sound";window.SNDBEDS=['wind','fire','night','birds','sea','rain','train','crowd','projector','room','space','saw'];</script>
+<script src="../js/sound.js"></script>
+<script src="sounds.js"></script>
+<script src="show.js"></script>
+</body>
+</html>
