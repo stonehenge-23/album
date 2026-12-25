@@ -11,7 +11,7 @@ window.BEATS=[
 {y:1890,c:[-96.6,33.4],s:11,t:'<b>Two corners of Texas.</b> Purvises and Packs are in Erath County. The LaRues are in Bowie County, more than two hundred miles away.',pins:[{c:[-98.22,32.24],t:'Erath County'},{c:[-94.42,33.45],t:'Bowie County'}]},
 {y:1907,c:[-100.6,33.2],s:9,t:'<b>Hamlin, Texas.</b> Robert and Frances Williams are home again after a terrible winter on the plains. Both die within the year, and Beulah is seven.',pins:[{c:[-104.52,33.39],t:'Roswell',left:1},{c:[-100.13,32.88],t:'Hamlin'}]},
 {y:1920,c:[-100.3,32.8],s:6.5,t:'<b>The railroad pulls them in.</b> Will Berkley works in the Santa Fe roundhouse at Slaton. John Franklin Stone will work for the Santa Fe too.',pins:[{c:[-101.64,33.44],t:'Slaton'},{c:[-100.41,32.47],t:'Sweetwater'}]},
-{y:1938,c:[-100.32,32.62],s:2.4,t:'<b>Twenty-five miles apart.</b> Donald Stone is born in McCaulley in 1936 and LuJean Purvis in Sweetwater in 1938. Every thread on this map ends here.',pins:[{c:[-100.20,32.78],t:'McCaulley'},{c:[-100.41,32.47],t:'Sweetwater'}]}
+{y:1938,c:[-100.32,32.62],s:2.4,t:'<b>Twenty-five miles apart.</b> Donald Stone is born in McCaulley in 1936 and LuJean in Sweetwater in 1938. Every thread on this map ends here.',pins:[{c:[-100.20,32.78],t:'McCaulley'},{c:[-100.41,32.47],t:'Sweetwater'}]}
 ];
 window.WEDDINGS=[
 {n:224,y:1795,d:'19 Nov 1795',p:'Harrison County, Virginia',t:'The bride’s father, John Wade Loofbourrow, signed the register page.'},

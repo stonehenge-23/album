@@ -176,7 +176,7 @@ const BEATS=[
 {y:1890,c:[-96.6,32.9],s:10,h:34,p:43,t:'<b>Two corners of Texas.</b> Purvises and Packs are in Erath County. The LaRues are in Bowie County, more than two hundred miles away.',pins:[{c:[-98.22,32.24],t:'Erath County'},{c:[-94.42,33.45],t:'Bowie County'}]},
 {y:1907,c:[-101.2,33.2],s:8.2,h:-12,p:42,t:'<b>Hamlin, Texas.</b> Robert and Frances Williams are home after a terrible winter. Both die within the year. Beulah is seven.',pins:[{c:[-104.52,33.39],t:'Roswell',low:1},{c:[-100.13,32.88],t:'Hamlin'}]},
 {y:1920,c:[-100.6,33.05],s:6.6,h:-18,p:43,t:'<b>The railroad pulls them in.</b> Will Berkley works in the Santa Fe roundhouse at Slaton. John Franklin Stone will work for the Santa Fe too.',pins:[{c:[-100.41,32.47],t:'Sweetwater'}]},
-{y:1938,c:[-100.30,32.71],s:2.7,h:-60,p:44,t:'<b>Twenty-five miles apart.</b> Donald Stone is born in McCaulley in 1936, and LuJean Purvis in Sweetwater in 1938.',pins:[{c:[-100.41,32.47],t:'Sweetwater',pair:1,side:'l'},{c:[-100.2,32.78],t:'McCaulley',pair:1}]},
+{y:1938,c:[-100.30,32.71],s:2.7,h:-60,p:44,t:'<b>Twenty-five miles apart.</b> Donald Stone is born in McCaulley in 1936, and LuJean in Sweetwater in 1938.',pins:[{c:[-100.41,32.47],t:'Sweetwater',pair:1,side:'l'},{c:[-100.2,32.78],t:'McCaulley',pair:1}]},
 {y:1957,c:[-91.4,35.9],s:27,h:50,p:39,t:'<b>And then you.</b> It took four families more than two hundred years. Every line on the map leads to you.',pins:[]}
 ];
 const Y0=1689,Y1=1960;
@@ -198,7 +198,7 @@ const PINS=[
 {y:1914,c:[-99.72,33.98],i:'lewis',l:7,s:'lewis-ruth',t:'Lewis and Ruth Berkley',u:'Near Crowell, Texas, 1914'},
 {y:1920,c:[-101.64,33.44],i:'wilselma',l:7,s:'wilselma',t:'The Wilselma Theatre',u:'Slaton, Texas, 1920'},
 {y:1936,c:[-100.2,32.78],i:'don',l:4,n:2,t:'Don Stone',u:'McCaulley, Texas, 1936',k:2,m:1},
-{y:1938,c:[-100.41,32.47],i:'lujean',l:6,s:'sweetwater',t:'LuJean Purvis',u:'Sweetwater, Texas, 1938',k:2,m:1},
+{y:1938,c:[-100.41,32.47],i:'lujean',l:6,s:'sweetwater',t:'LuJean',u:'Sweetwater, Texas, 1938',k:2,m:1},
 {y:1938,c:[-100.33,32.6],i:'lujean',i2:'don',l:0,s:'sweetwater',t:'LuJean and Don',u:'Born twenty-five miles apart',k:2,pair:1},
 {y:1957,c:[-93.29,37.21],i:'sheryl',l:0,n:1,t:'You',u:'Springfield, Mo., 1957',k:3}
 ];

@@ -14,7 +14,7 @@ window.STORIES=[
  hero:{paper:1,img:'np-teter',alt:'Seven signatures in a column. The first is Isaac Teter and the seventh is A Lincoln.'},who:[3,6,13,27,55,110,111,220,221,440,441,882,1764],
  html:pr(`In August 1836 about a hundred men in Sangamon County, Illinois, asked the county to buy “Scrapers” for its public roads, for the “laudable object of facilitating, cheapening and comforting” everybody’s travel. ${p(110,'Isaac Teter')} signed at the top of a column. Count down six more names and you come to A Lincoln.`,
  `Lincoln was twenty-seven that August. He had just been elected to the state legislature for the second time, and the next month he got his license to practice law. Long afterward somebody went over the petition and underlined his name in blue. Isaac’s has no line under it.`)
- +fig('np-petition','The second page of names, August 1836.',{s:'petition',alt:'A page of about sixty signatures in columns, from an 1836 petition'})
+ +fig('np-petition','The second page of names, August 1836.',{s:'petition',alt:'A page of about fifty signatures in columns, from an 1836 petition'})
  +pr('<h2>How he is yours</h2>',
  `Isaac’s daughter ${p(55,'Elizabeth')} married ${p(54,'James Tate')}. Their daughter ${p(27,'Mary')} married ${p(26,'David Pack')}. Their daughter ${p(13,'Ida')} was ${p(6,'Don Purvis’s')} mother, and Don was ${p(3,'LuJean’s')} father. Your tree has Isaac’s name and the year he was born, and stops there.`,
  '<h2>Lincoln and the Teters</h2>',
@@ -307,7 +307,7 @@ window.STORIES=[
 
 {slug:'rope',title:'The rope that slipped',img:173,pos:'22% 20%',
  card:'Melvin’s cousin Will was hanged for murder in 1894. He lived until 1938.',
- sub:'Will Purvis was hanged in front of a crowd in Columbia, Mississippi. Then he stood up.',
+ sub:'Will Purvis was hanged in front of a crowd in Columbia, Mississippi. He lived another forty-four years.',
  hero:{split:1,img:173,pos:'20% 10%',alt:'Will and Sarah Purvis'},who:[12,24,48],
  html:pr(`${p(12,'Melvin Purvis')}, your great-grandfather, seems to have had a first cousin named Will. By the family trees they shared a grandfather, ${p(48,'James Morgan Purvis')}. Melvin was eight and living in Texas on the day Will was hanged.`,
  `<ul class="tl"><li><b>1893</b><span>Will, about twenty, is convicted of killing a farmer named Will Buckley. Buckley’s brother swears he saw Purvis near the place with a gun. Purvis says he had nothing to do with it.</span></li><li><b>7 Feb 1894</b><span>The trap opens at Columbia. The noose comes undone and he drops to the ground, alive. The crowd won’t let the sheriff try again.</span></li><li><b>1895</b><span>He is sentenced to hang a second time. Friends break him out of jail.</span></li><li><b>1896</b><span>Mississippi has a new governor, who promised in his campaign to help him. Will gives himself up, and the governor changes the sentence to life in prison.</span></li><li><b>19 Dec 1898</b><span>The brother takes back his testimony. Will is pardoned.</span></li><li><b>1917</b><span>A dying man named Joe Beard confesses to being part of the killing.</span></li><li><b>1920</b><span>Mississippi pays Will Purvis $5,000.</span></li></ul>`,
@@ -454,7 +454,7 @@ window.STORIES=[
  hero:{doc:1,img:'np-xmas',pos:'50% 0%',alt:'Newspaper notice: Christmas tree to be held at Wilselma Theatre'},who:[15,14,7],
  html:pr(`Fate Williams wrote that his brothers ${'“operated a picture show on the north side of the square in Slaton in the fall of 1920.”'} Then he sold them some lots of his own, and “they built a theater on the corner lot”. The old <em>Slaton Slatonite</em> can now be read online, and it fills in a good deal that he left out.`,
  '<h2>First, why they were in Slaton</h2>',
- `Floyd Williams, ${p(15,'Beulah’s')} brother, ran a meat market there. On 7 December 1918, in the influenza autumn, his wife died of pneumonia. Seven weeks later this was in the paper:`)
+ `Floyd Williams, ${p(15,'Beulah’s')} brother, ran a meat market there. On 7 December 1918, in the influenza autumn, his wife died of pneumonia. Nearly eight weeks later this was in the paper:`)
  +fig('np-beulah','<em>Slaton Slatonite</em>, 31 January 1919. The daughter is Daphne, not quite two. The family had been living in Albuquerque.',{c:'small'})
  +fig('np-will','Four weeks later, on 28 February, it was Will’s turn.',{c:'small'})
  +pr('<h2>A theater with no name</h2>',
@@ -621,7 +621,7 @@ window.STORIES=[
 
 {slug:'sweetwater',title:'How everyone got to Sweetwater',size:'wide',img:1302,pos:'50% 40%',
  card:'Eight families, and the railroad that gave several of them work.',
- sub:'Your parents were born two years and twenty-five miles apart. The railroad had a hand in it.',
+ sub:'Your parents were born about twenty-five miles and less than two years apart. The railroad had a hand in it.',
  hero:{img:1302,pos:'50% 36%',alt:'Children sitting in the cab window of an A.T. & S.F. locomotive'},who:[2,3,4,5,6,7,14,15,10,12],
  html:pr(`There’s a picture in your gallery of children in the cab window of a locomotive. It says A.T.&S.F., for the Atchison, Topeka and Santa Fe. That name turns up again and again in your family’s papers.`,
  `<ul class="tl"><li><b>1905–06</b><span>The Orient railroad reaches Sylvester and then McCaulley, in Fisher County. In 1936 your father will be born in McCaulley.</span></li>

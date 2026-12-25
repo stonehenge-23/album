@@ -115,7 +115,7 @@ window.REELS=[
 {title:'You’re halfway through.',sub:'Stretch your legs. Get something to drink.',inter:1,open:{id:'halfway',c:'black'},pages:[]},
 
 {title:'Sweetwater',sub:'Nolan County, Texas, 1938',open:{id:'part-5',c:'red',cut:'c-lj16',bg:'sun',d:'yellow',fw:.43,alt:'LuJean, from the yearbook'},pages:[
- {id:'baby',lay:'full',c:'red',pic:'m-baby',at:[.46,.13],side:'br',bw:.37,cap:'LuJean Purvis',lines:[
+ {id:'baby',lay:'full',c:'red',pic:'m-baby',at:[.46,.13],side:'br',bw:.37,cap:'LuJean',lines:[
   {h:'And here you are.',t:'You were born in Sweetwater, Texas, in 1938.',z:[.98,.12,1.14]},
   {h:'You still don’t look too sure about the photographer.',z:[.98,.17,1.36]}]},
  {id:'four-children',lay:'plate',c:'white',pics:[['m-four','Daphne with Jimmy, Donna, LuJean and Glenda']],side:'r',lines:[{h:'Your mother with all four of you.',t:'Jimmy, Donna, you, and Glenda.'}]},
@@ -132,7 +132,7 @@ window.REELS=[
  {id:'see-a-pilot',lay:'split',c:'yellow',pic:'m-wasp3b',at:[.4,0],side:'l',cap:'Women pilots of the Second World War',lines:[
   {h:'You were a little girl then. Did you ever see one of them?',t:'If anybody is sitting with you, tell them about it.',hold:1}]},
  {id:'yearbook',lay:'plate',c:'white',pics:[['m-lj16','From the yearbook']],side:'r',lines:[{h:'And here you are again, in the yearbook.'}]},
- {id:'junior-princess',lay:'split',c:'red',pic:'m-princess',at:[.45,.3],side:'l',cap:'“Junior princess, Lu Jean Purvis”',lines:[
+ {id:'junior-princess',lay:'split',c:'red',pic:'m-princess',at:[.45,.3],side:'l',cap:'Junior princess, in the yearbook',lines:[
   {h:'You were junior princess.'},{h:'Just look at all the cloth in that skirt.'}]},
  {id:'don-stone',lay:'cut',c:'blue',cut:'c-lujean',bg:'sun',d:'sky',fw:.5,side:'r',cap:'LuJean',lines:[{h:'And there was a young man named Don Stone.'}]}]},
 
@@ -193,5 +193,5 @@ window.CAST=[
  ['Don Stone','Himself'],
  ['Sheryl, Syndi and Jeff','The children'],
  ['A black dog and a gray one','Good dogs'],
- ['LuJean Purvis Stone','The cover girl']
+ ['LuJean','The cover girl']
 ];
