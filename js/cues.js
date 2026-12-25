@@ -1,4 +1,4 @@
-/* Sheryl’s sounds: library recordings, no voice. All it needs arrives as a ‘moment’ (see moment.js), so replacing this file,
+/* Sheryl’s sounds: library recordings, no voice, a stand-in until the new ones are ready. All it needs arrives as a ‘moment’ (see moment.js), so replacing this file,
    sound.js, css/sound.css and the snd folder replaces the sound. */
 /* What each story sounds like. Quiet on purpose: a background here and there, one small sound when it helps,
    and nothing at all where the story is about a death, a whipping or somebody who was owned.
